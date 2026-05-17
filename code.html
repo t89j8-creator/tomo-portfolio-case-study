@@ -1,0 +1,507 @@
+<!DOCTYPE html><html class="light" lang="de" style="width: 1280px; height: 11364px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e2e2e2",
+                        "secondary-fixed": "#e3e1ec",
+                        "surface-container-low": "#f3f3f4",
+                        "inverse-primary": "#c6c6c6",
+                        "on-primary-container": "#848484",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-tertiary-container": "#838485",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "secondary-container": "#e3e1ec",
+                        "surface": "#f9f9f9",
+                        "outline": "#7e7576",
+                        "on-secondary-fixed-variant": "#46464e",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dadada",
+                        "primary-fixed": "#e2e2e2",
+                        "on-secondary-fixed": "#1a1b22",
+                        "primary-container": "#1b1b1b",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "tertiary-fixed": "#e2e2e3",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "background": "#f9f9f9",
+                        "surface-tint": "#5e5e5e",
+                        "on-tertiary-fixed-variant": "#454748",
+                        "on-tertiary-fixed": "#1a1c1d",
+                        "primary": "#000000",
+                        "secondary": "#5d5e66",
+                        "surface-bright": "#f9f9f9",
+                        "secondary-fixed-dim": "#c6c5cf",
+                        "on-surface-variant": "#4c4546",
+                        "on-secondary-container": "#63646c",
+                        "outline-variant": "#cfc4c5",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-container": "#1a1c1d",
+                        "on-background": "#1a1c1c",
+                        "tertiary": "#000000",
+                        "surface-container-high": "#e8e8e8",
+                        "brand-teal": "#00a09a",
+                        "brand-mint": "#C8EDE0",
+                        "brand-navy": "#0D2233"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "section-gap": "128px",
+                        "margin-tablet": "32px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "headline-md": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "display-lg": ["Inter", "sans-serif"],
+                        "inter": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "label-sm": ["11px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            -webkit-font-smoothing: antialiased;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 border-b border-primary dark:border-outline bg-surface dark:bg-background">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-extrabold text-primary dark:text-on-background uppercase tracking-tight">
+                DESIGNER.Tanja.</div>
+<div class="flex gap-gutter items-center">
+<a class="font-label-md text-label-md tracking-widest uppercase text-primary dark:text-on-background border-b border-primary dark:border-on-background pb-1 transition-all duration-200 ease-in-out" href="#">Work</a>
+<a class="font-label-md text-label-md tracking-widest uppercase text-secondary dark:text-on-surface-variant hover:underline underline-offset-4 decoration-1 transition-all duration-200 ease-in-out" href="#">About</a>
+<a class="font-label-md text-label-md tracking-widest uppercase text-secondary dark:text-on-surface-variant hover:underline underline-offset-4 decoration-1 transition-all duration-200 ease-in-out" href="#">Contact</a>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="pt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-12">
+<h1 class="font-display-lg text-display-lg font-extrabold uppercase tracking-tighter mb-base">tomo.&nbsp;</h1>
+<p class="font-body-lg text-body-lg text-secondary w-full font-medium">Die Begleitapp für deine Physiotherapie.&nbsp;<br><br>tomo ist ein vollständiger Product Design Case, den ich im Rahmen meiner Weiterbildung an der Digitale Leute School über vier Monate entwickelt habe. Angefangen mit Nutzerforschung und dem direkten Austausch mit Patienten und Physiotherapeuten, über Konzeption und Wireframing, bis hin zu Visual Design, Prototyping und Usability-Testing.</p>
+</div>
+</div>
+<div class="mt-gutter w-full aspect-[16/9] overflow-hidden">
+<img alt="Vanguard Identity Mockup" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGpia3l67YQoIURI-avgqDXPoJGbBUYQ3VU5gZmsCb7MMMfzXFhWFMBNJ4iEf7zd8NJB2O7OIIoDgkRdwAiO2A2tWI8VJyEZXVL-W0inyXePT0HMgjQT9ZUG00IkORfuIPoi8BzKc77X-QGvDkG2nXkzIABbf5ewQqtjQ50hNdQsd8ZhmovWlvMkv0TNbqRwio8nq95heJrwDXKcpwJNgxRKtkMhBGwl07HBPKOgvkUSaZ6yygd5k1HXH5xEb9PlXoVqDfeKSZJDGwRQ0">
+</div>
+</section>
+<!-- Project Info Bar -->
+<section class="py-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter border-t border-primary pt-gutter">
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary block mb-2">Kunde</span>
+<span class="font-body-md text-body-md font-bold">Digitale Leute School</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary block mb-2">Zeitraum</span>
+<span class="font-body-md text-body-md font-bold">Bootcamp, 4 Monate</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary block mb-2">Bereich</span>
+<span class="font-body-md text-body-md font-bold">Productdesign (UX/UI Design)</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary block mb-2">Tools</span>
+<span class="font-body-md text-body-md font-bold">Figma, Miro, Google Forms, Slack</span>
+</div>
+</div>
+</section>
+<!-- Case Study Content -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-start-2 md:col-span-5 mb-gutter">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-widest text-secondary block mb-4">Das Problem</span>
+<h2 class="font-headline-lg text-headline-lg font-bold mb-gutter leading-tight">Physiotherapie wirkt nur, <br>wenn Patienten <span class="italic font-bold">wirklich üben.</span></h2>
+<p class="font-body-lg text-body-lg text-secondary mb-gutter">
+                        Zwischen dem Moment, in dem der Therapeut die Bewegung zeigt, und dem Abend zu Hause passiert oft: <span class="font-bold text-primary">nichts.</span> Nicht weil Menschen faul sind. Sondern weil sie allein sind. Mit einem Papierzettel. Und keiner Ahnung, ob das, was sie tun, richtig ist.
+                    </p>
+<div class="mt-gutter border-l-2 border-primary pl-gutter py-2 mb-gutter">
+<p class="font-body-lg italic font-medium">„Ich dachte zuerst, das Problem sei fehlendes Wissen. Meine Interviews haben mich korrigiert."</p>
+</div>
+<p class="font-body-lg text-secondary">
+                        Das eigentliche Problem war nicht Information — es war fehlende <span class="font-bold text-primary">Begleitung.</span> Die Lücke zwischen Praxis und Wohnzimmer ist nicht technisch. Sie ist emotional.
+                    </p>
+</div>
+<div class="md:col-start-8 flex flex-col gap-4 md:col-span-5">
+<div class="bg-white p-6 border border-outline-variant rounded-xl flex gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary">help</span></div>
+<div><h4 class="font-bold text-body-md mb-1">Unsicherheit bei der Ausführung</h4><p class="font-body-md text-secondary text-sm">Strichzeichnungen reichen nicht. Patienten wissen nicht, ob sie den falschen Muskel anspannen.</p></div>
+</div>
+<div class="bg-white p-6 border border-outline-variant rounded-xl flex gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary">schedule</span></div>
+<div><h4 class="font-bold text-body-md mb-1">Zeitdruck &amp; fehlende Routine</h4><p class="font-body-md text-secondary text-sm">Übungen konkurrieren mit Arbeit, Familie, Erholung. „Vergessen" ist der häufigste Abbruchgrund.</p></div>
+</div>
+<div class="bg-white p-6 border border-outline-variant rounded-xl flex gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary">trending_down</span></div>
+<div><h4 class="font-bold text-body-md mb-1">Motivationsloch nach der Sitzung</h4><p class="font-body-md text-secondary text-sm">Motivation ist direkt nach der Therapie hoch — und sinkt schnell ohne sichtbaren Fortschritt.</p></div>
+</div>
+<div class="bg-white p-6 border border-outline-variant rounded-xl flex gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary">link</span></div>
+<div><h4 class="font-bold text-body-md mb-1">Keine Brücke zur Praxis</h4><p class="font-body-md text-secondary text-sm">Fragen zwischen Terminen gehen verloren. Therapeuten wissen nicht, what zu Hause passiert — und Patienten vergessen, was sie fragen wollten.</p></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<hr class="border-outline-variant/50">
+</div>
+<!-- Kontextanalyse Section -->
+<section class="mt-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-start-2 md:col-span-5 mb-gutter">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-secondary block mb-4">KONTEXTANALYSE</span>
+<h2 class="font-headline-lg text-headline-lg font-bold mb-gutter leading-tight"><span class="font-bold">65,2%</span> der Befragten haben Youtube-Videos angegeben.</h2>
+</div>
+<div class="md:col-start-8 md:col-span-4 flex flex-col gap-6">
+<div>
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-secondary block mb-4">Problem:</span>
+<p class="font-body-md text-secondary mb-4">
+                            YouTube hat eine riesige Auswahl. Der Patient muss sich die Zeit nehmen, das „richtige Video“ zu finden. Außerdem ist nicht garantiert, dass das ausgewählte Video individuell auf seine Bedürfnisse passt.
+                        </p>
+<p class="font-body-md text-secondary">
+                            Das bedeutet: Zeitaufwand, fehlende Individualisierung und zusätzlicher Aufwand.
+                        </p>
+</div>
+<div class="bg-brand-mint p-8 rounded-xl">
+<p class="font-body-lg font-bold text-primary">Mit tomo hat das ein Ende. <br>Jede Übung kommt vom eigenen Therapeuten, individuell und ohne Suche.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stages of Work -->
+<section class="bg-[#00a09a] px-margin-mobile md:px-margin-desktop py-40 mt-32">
+<div class="max-w-container-max mx-auto">
+<div class="mb-12">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-white/80 block mb-4">Stages of work</span>
+<h2 class="font-inter text-headline-lg md:text-display-lg font-extrabold text-white uppercase tracking-tighter">Research &amp; Prozess</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Block 1 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-6 flex flex-col h-full">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-white/70 mb-4">Research &amp; Discovery</span>
+<h3 class="font-inter text-headline-md font-bold text-white mb-4">Problemraum öffnen</h3>
+<p class="font-body-md text-white/80 mt-auto">- Hypothesen&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>&nbsp; &nbsp;formulieren <br>- Kontextanalyse <br>- User Interviews <br>&nbsp; &nbsp;&amp; Umfrage</p>
+</div>
+<!-- Block 2 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-6 flex flex-col h-full">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-white/70 mb-4">Synthese</span>
+<h3 class="font-inter text-headline-md font-bold text-white mb-4">Verstehen <br>&amp; Clustern</h3>
+<p class="font-body-md text-white/80 mt-auto">- Affinity Mapping <br>- Nutzersegmente <br>- Personas <br>- HMW-Fragen</p>
+</div>
+<!-- Block 3 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-6 flex flex-col h-full">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-white/70 mb-4">Konzept</span>
+<h3 class="font-inter text-headline-md font-bold text-white mb-4">Ideen <br>&amp; Struktur</h3>
+<p class="font-body-md text-white/80 mt-auto">- Idea Napkin <br>- Customer Journey - Business Model <br>- Canvas</p>
+</div>
+<!-- Block 4 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-6 flex flex-col h-full">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-white/70 mb-4">Design</span>
+<h3 class="font-inter text-headline-md font-bold text-white mb-4">Wireframes <br>&amp; Prototype</h3>
+<p class="font-body-md text-white/80 mt-auto">- Lo-Fi Wireframes <br>- Visual Design<br>- Hi-Fi Prototyp in&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Figma</p>
+</div>
+<!-- Block 5 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-6 flex flex-col h-full">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-white/70 mb-4">Testing</span>
+<h3 class="font-inter text-headline-md font-bold text-white mb-4">Validation <br>&amp; Iteration</h3>
+<p class="font-body-md text-white/80 mt-auto">- Usability-Tests&nbsp; <br>- Findings &amp; Iteration - KPIs &amp; Metriken</p>
+</div>
+</div>
+</div>
+</section><section class="relative w-full overflow-hidden bg-primary">
+<div class="absolute inset-0 z-0">
+<img alt="User Persona Background" class="w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida/ADBb0uh_CpmKSxzOpUAIVNhtaiQXefO_C7n1kBC2Qtjj1h2aD09d3yq0FAwTChoQG6BGbusUvJMNx6qUxRK_5hu_-cX-DCZcUOHQ5dFIGtYrM2S_JfI7QJlNvsIJDvHf8iyd8hNqdeN7l8WsJzA4SnObXcUC_q1cE3cGcEVBWA_MtUj7Fu-Zkyra5K7uEXuDMetq4-758lfwdAy3Cm4rvLfbYQv8-JIdVZdIAtrrq-qR04DEXdO2fvZWEjLB0zez">
+<div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop py-40 max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter"><div class="lg:col-span-8 text-white">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-white/80 block mb-4">User Persona</span>
+<h2 class="font-display-lg text-display-lg font-bold uppercase tracking-tighter mb-2">Lukas, 34 Jahre</h2>
+<p class="font-headline-md text-headline-md font-medium text-white/90 mb-8">Bauingenieur · sportlich aktiv · Schulterverletzung seit 4 Monaten</p>
+<ul class="space-y-4 mb-12">
+<li class="flex items-start gap-3 font-body-lg">
+<span class="material-symbols-outlined text-white/70 mt-1">check_circle</span>
+<span class="">Hohe Technikaffinität, nutzt Smartphone als primäres Gerät</span>
+</li>
+<li class="flex items-start gap-3 font-body-lg">
+<span class="material-symbols-outlined text-white/70 mt-1">check_circle</span>
+<span class="">Sucht aktiv nach Zusatzinformationen, weicht auf YouTube aus</span>
+</li>
+<li class="flex items-start gap-3 font-body-lg">
+<span class="material-symbols-outlined text-white/70 mt-1">check_circle</span>
+<span class="">Führt Übungen 2× pro Woche durch, meist nach der Arbeit</span>
+</li>
+</ul>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card 1 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-xl">
+<h4 class="font-headline-md font-bold text-white mb-6 uppercase tracking-tight">Pain Points &amp; Frustrations</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 font-body-md text-white/90">
+<span class="material-symbols-outlined text-white mt-1 text-xl">cancel</span>
+<span class="">Strichzeichnungen zu statisch <br>für komplexe Bewegungen</span>
+</li>
+<li class="flex items-start gap-3 font-body-md text-white/90">
+<span class="material-symbols-outlined text-white mt-1 text-xl">cancel</span>
+<span class="">Weiß nicht, ob er Ausweichbewegungen macht</span>
+</li>
+<li class="flex items-start gap-3 font-body-md text-white/90">
+<span class="material-symbols-outlined text-white mt-1 text-xl">cancel</span>
+<span class="">YouTube-Videos passen nicht <br>zur individuellen Diagnose</span>
+</li>
+</ul>
+</div>
+<!-- Card 2 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-xl">
+<h4 class="font-headline-md font-bold text-white mb-6 uppercase tracking-tight">Needs &amp; Goals</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 font-body-md text-white/90">
+<span class="material-symbols-outlined text-white mt-1 text-xl">star</span>
+<span class="">Klare visuelle Anleitung mit Körpergefühl-Feedback</span>
+</li>
+<li class="flex items-start gap-3 font-body-md text-white/90">
+<span class="material-symbols-outlined text-white mt-1 text-xl">star</span>
+<span class="">Sicherheit, dass er die Übung korrekt ausführt</span>
+</li>
+<li class="flex items-start gap-3 font-body-md text-white/90">
+<span class="material-symbols-outlined text-white mt-1 text-xl">star</span>
+<span class="">Direkte Verbindung zu seinen spezifischen Übungen</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4"></div></div>
+</div>
+</section>
+<!-- Experteninsights Section -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-start-1 mb-gutter md:col-span-12">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-secondary block mb-4">Experteninsights</span>
+<h2 class="font-headline-lg text-headline-lg font-bold leading-tight mb-4">Nicht nur Patienten. <br>Auch Therapeuten.</h2>
+<p class="font-body-lg text-body-lg text-secondary w-full">Um tomo wirklich aus beiden Perspektiven zu entwickeln, habe ich nicht nur Patienten befragt — ich hatte auch direkten Austausch <br>mit Physiotherapeuten. Ihr Blick auf die Betreuungslücke war entscheidend dafür, wie die App heute funktioniert. Durch diese duale Herangehensweise konnte ich sicherstellen, dass die Lösung sowohl die klinischen Anforderungen als auch die emotionalen Bedürfnisse der Nutzer erfüllt.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-8">
+<div class="p-6 border-t border-outline-variant/30">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-4">Insight 01</span>
+<p class="font-body-md text-secondary">
+                Therapeuten fehlt oft das Feedback, <br>ob Übungen zu Hause korrekt oder überhaupt durchgeführt wurden.
+            </p>
+</div>
+<div class="p-6 border-t border-outline-variant/30">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-4">Insight 02</span>
+<p class="font-body-md text-secondary">
+                Die Dokumentation des Fortschritts ist <br>oft ungenau und basiert auf subjektiven Berichten der Patienten.
+            </p>
+</div>
+<div class="p-6 border-t border-outline-variant/30">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-4">Insight 03</span>
+<p class="font-body-md text-secondary">
+                Eine bessere digitale Anbindung würde die Qualität der Therapie zwischen den Sitzungen massiv steigern.
+            </p>
+</div>
+</div>
+</section>
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16"><div class="md:col-start-1 md:col-span-12">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-secondary block mb-4">Visual Identity</span>
+<h2 class="font-headline-lg text-headline-lg font-bold mb-16 leading-tight">Typografie &amp; Farbpalette</h2><div class="space-y-12 mt-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col items-start">
+<img alt="Headline Typografie" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3TtXgEaLAVM8o_hwRxTIbC15iOEVwEN6FxLbMbcDjt9I3cyMRI5QPeUzEFHhZ6dH2uYzShaUsQ0u30PIQEWD2zXyNAuAirezVO1dpJ06P_P8od3T6Npi84niOMxnJXUcq8Okp_ArXyj8eKV7ULxhfttPMTte5xUwLPBIMPsZlpfqdYJR4vKluTC3bTjWLZWzrmav4JUXysJ3MF0_uvvfLKj_PV9btyQkooOWjCOMeeisT8TrtATIGMn1HXsv2h_wxkqC52PNHOzN-">
+</div>
+<div class="flex flex-col items-start">
+<img alt="Body Typografie" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBBX5OquJ_kbqu7AjSGg5TsUWdAhQ_37K2FvhkGvCiTnvCXfAFQ_eS5tDEEhCKPxnBa0tm4IDx8faFXX2URyBmWcPx7Ch5EDSuHrDRL9LC7MohmaOy2oz7ymFY0WRzvAEV0Og3cmUzQbJu9VDDDLfRj8TKHMOC9EERRlY58WWTI6jMxGxy_65lF0zS9HqGlYxBJWbqFWBhbg_QsN0kNympPN-W11WJf8hTO8rnUtyWkHlnKIHNccK5evpPrnlr4SRl-LsvDG6dUGqF">
+</div>
+</div>
+<div class="w-full"><img alt="Farbpalette" class="w-full h-auto block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcFltU5HuQwxV935eH58WxATeVOfmQsUNqEOV27P0Og82f_dKzLCLbD-6sT4jS0p--51oqKI_0SWrFIVt9IP6521raVYg8yVhUIYisBjvGhiR6YXZ9LD9cIHwai1Ve4ijJgy8cJjAYLidstT39PlMWaKAnPZMfw14FIflfWqRt1__kXiGR7-aueQQVRXJDQz9zrXC0Rna-oxbyHorNZmHc-9f6j0ASgS-WIe5l2qGGYSqp62-8LAXA0Yj9GiXR_NMiKIs-Jy0BIKtx"></div>
+</div>
+</div>
+<div class="md:col-span-12 flex flex-col gap-12 mt-16">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-2">Leitidee</span>
+<p class="font-body-md font-bold text-primary">Klar &amp; klinisch-warm</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-2">Zielgruppe</span>
+<p class="font-body-md font-bold text-primary">tech-affin, motiviert, verletzlich</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-2">Emotion</span>
+<p class="font-body-md font-bold text-primary">Sicherheit, Fortschritt, kein Druck, Vertrauen</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary block mb-2">Beschwerden-Farbton</span>
+<p class="font-body-md font-bold text-primary">sanft, nicht erdrückend</p>
+</div>
+</div>
+</div></div>
+</section>
+<!-- Solution Section -->
+<section class="mt-section-gap py-section-gap bg-brand-navy">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-start-1 md:col-span-12">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-brand-mint block mb-4">Die Lösung</span>
+<div class="md:col-span-6 mb-12">
+<p class="font-body-lg text-body-lg text-brand-mint/80">
+            tomo ist kein zweites YouTube und kein Fitnesstracker. Es ist ein Therapie-Begleitsystem, das die <br>Brücke zwischen Praxis und Wohnzimmer schlägt — individuell, empathisch und alltagstauglich.
+          </p>
+</div><div class="mt-16 mb-12">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-brand-mint/80 block mb-6">HMW-Frage</span>
+<h3 class="font-display-lg text-headline-lg-mobile md:text-headline-lg italic font-medium leading-tight text-white">
+          „Wie können wir fachliche Führung und menschliche Begleitung so übersetzen, dass der Patient motiviert <br>bleibt und sich sicher fühlt?"
+        </h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-24">
+<div class="md:col-span-6">
+</div>
+</div>
+<div class="space-y-section-gap">
+<!-- Feature 01 -->
+<div class="border-t border-brand-mint/20 pt-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-12"><h4 class="font-headline-md font-bold mb-4 uppercase text-white">feature 01: Energie-Check-In</h4><p class="font-body-md text-brand-mint/80">Martina wählt beim Start ihr Energielevel. Ein Algorithmus reduziert den Plan auf 2–3 „Essential-Übungen". <br>Keine Alles-oder-Nichts-Falle. Die Einstiegshürde sinkt auf Minimum.</p></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6"><img alt="Energie-Check-In Mockup 1" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida/ADBb0uhHXOuXJF--h0ELY2Ysvb-5BgAPabxJdVxk0fS02dTDWnQILoATAAbofjC0YEt4iUgetEMcsCFgW8VTHhhJ3lHtUdlJocalpogm2RaPPxfzHq5JBs7MT7G_b2lkw8qdjRWKLXkwMdfFFCdSNKYBOKL1EDJvyiyWypcBIsgBqbCoKuhCUQ5IjWoOWhvi4TaZbR6IFWz01LjWM5yIA4FLgZFjXiA1IgQ1mCkcONv34XMgC3P8Pybk-KE7Dfb1_dRLM64QLXC0TBGa1AQ"><img alt="Energie-Check-In Mockup 2" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida/ADBb0uhxOBi4k5jJ_Ig2T3Mg3exaqIQjgyHN7u_qKh52nokODOSwgaRHQIHVdrfCGABh4dZEuNpYdaE9eMYQe5FHsMlIj8M5tX9ad-C_lLo7AxiEfn_6hUDu9FyshOlryf2a26CtQ5M3s5mHLze0GqAjn-myC0tWfc22m_qVKWxmVpWkzitBYeL5R9XTAVRviBS614BXDJkCOld-1eUhL7PNpMG1NVnLOevvbuqjCw76SFGg8j1Nsm9evjQgCeVl00c3tniqUDjvaD3jGOo"><img alt="Energie-Check-In Mockup 3" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida/ADBb0ug7723zFOkNVukyETKPCkt1jmCdAubhPe8Z1QdG4oZ1zuuWIO69Vg9YM7_8oyUy0KKD4JD9Zvgp8UR4aYEQSeF9SHoCF9av7Kua1Uwu4icNlJXyWRNMbiF-tV_7UK8AbVEaVCUudFDSvhbqnHWqg2bk9n59aFblFCRMiY5_VK9Ix0_rBDy8NCR6NC4bqEwUp60NzoekdsYoeHDErH-xW2VjDQetsmGQt751ajZRB9H6ILFHa0NHK6IakRGcFgrv_SCpRJ3MNhLBShA"><img alt="Energie-Check-In Mockup 4" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida/ADBb0uhq5EythifB65RIp-xGL_LAv-stfNCW0fr1jooQX2z_z2Hcmx942jwvW-RYbvHg1tq_FqadP_kPuhbyunra575dT2vtg-JGlH41YWoj2lBTiQ5nROPYMi9rVvLDPNtQFy5h3wdF3Jd0aNAKZ1WeJM-OapYHgiE0t-IRHq1ViFGiWTGNMsbpsVjSBJYtBkCGjp2dwohxtFHVql9YEsuwJeSUZy4x8ONRVtfHcRdfV3tSkI9hrnYNl66P_m6FIsnHcAFVNG9qIPZX7hI"><img alt="Energie-Check-In Mockup 5" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida/ADBb0uiXj-N7H5OiWEcTv68r4_Mz-R_qh4hFhepMaIgkJlJX1w33AG8XgJeUUZgH2PKtiTHASC-vEuk5bJrHGOv8XngMXQT88S1mEjOlFxF6tZDFEAH-n71LBC4fwLONbOyPyBJx1Dwp5XSdBcHJzc0BJI_tm-sHpAhv8jSAtaqwgbCV1YyCELpLPxR7G_B9BRKQa1fiKJ6EsAzX9SA1nnfePMjtOumO8Vhb95ARs0nZXqLDPsgPstri5E3uCulSzT6srfCBBdlrn4Aw1ZA"><img alt="Energie-Check-In Mockup 6" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida/ADBb0ug3ZztLa4QtiCJR-OeaXIgZrKh4ADOLFqcLEXlb9RdCseKg81329B8397eBlJX2D4HRwjvG4cBjQ1IpXVjo2mU_DFTpwfla9J-eFMl2F_0DRsfekQmPDVy18gK6O07Ki3S5XRb__u3gaVYHnAabST17jJNlvCqPI1YL5AfeB5qT-xrHO6YIqs_nNQgAr26LOg4fYu65JaFzLmteeTRoUl6bDQ9EKq9sZFavH8GhE0dQ3_4oo2zDnXDSFIXfNmbpNY98Hn1NuKmJeFg"></div>
+</div>
+<!-- Feature 02 -->
+<div class="border-t border-brand-mint/20 pt-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-12"><h4 class="font-headline-md font-bold mb-4 uppercase text-white">Feature 02: Muscle Map</h4><p class="font-body-md text-brand-mint/80">Übungsvideos mit leuchtenden Heatmap-Zonen zeigen exakt, welcher Muskel arbeiten soll. <br>Lukas weiß erstmals sicher, ob er die Übung richtig macht. Kein Feature, sondern ein Gefühl.</p></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6"><img alt="Übungsplan" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGxjPJgiYu0At0sQ0E7Uj34CQfpOFRJEgeoDqNKQxuA9cicl7yeFn7lgeCJUsWyOyWV_7CdkIqw2vgP-38nVhFwtlXs7mpgCZC01aTuO921EgKUcPInhKCBqx82x5lPqF2tWUFPC7s9azkgcBtfD53wMXNhYTLaUpDfqjiLe2ljK6tEK3leDNOY_WWdUGtEWD6jEUAlHSZWSE9w8J9bW2E4LEFyCzVtHx9Kpluye7SM6ryu4SGc8eooG4Yeod--y9VgLinsEZ3-AZO"><img alt="Übungsdetails" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzTXvLrXDGUcpRjqPT811PeTjaDDSlxGt1WWYOgBiG6GRthb0dUkRIfIlzFNqw3FWZhBvzTDiGoG3_aWH5aEO_7IrSFe8aFozAny5Fmnem4KB4STNHfQo_7G1XooGk8VsBuVIoAgddnndYR1yC35voFgzvZ_R2_xB77_1640Az-V25ocRNvAONzTZFixqz6MLFK8OEIDkl3CzMZh8i-v2Klo8qeRWULBU-9J46ecVGe4IyXHs-dzokoQ_CAB6zJNxO0TWjJpix59Tm"><img alt="Muscle Map Video" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4zOtiKpDvldyeU82-1jWSa0CwnsGcbJ6-epAc4tK5wOBEOqfLWbLU8pbEKaU9C961PYO8KZKx0wwmDDchLXu8QQSCmKWvd0zrZQx1s6Jfo9wjWQYEYwUSRjAv301IckSqu_HFoyq2lAHYLKXIQq9h_NDnScsYHPfQxLwyp3CqWORxHWrCljLwhE2ByX5x7vqoLnN5WvzaMYTg_48xmNnlzjFE5sbZrIZQXFMTf5_0hPES4BLzRu20FRCPj22vh_Lx4tzP5Ovw4XLv"><img alt="Notiz hinzufügen" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4beGl-L32iNTQL9bvZqJCqHzNgcKGKtUUvmsxi9w52LnqbZlJOSRN1lVQvKyUh0p-QHeDA7M9kFrRsgYYXjo4n2FuQvBwSwZQ4a9XDVInL05qzw9cbI-Nzdre0AseNZLgti9tvETh2yOa4AYTMUXo05bDJ3CfkyN2YuKOKGoCXsKgKFIG3Z4Qh_2udhwbBkkHHMGoFzjEF_DKFUS_-0sc7fOhdAOd2jA3KYyrjdsEYH0OYV-TeL402V1E4z_ZCwZeKNCgEGXCHX7_"></div>
+</div>
+<!-- Feature 03 -->
+<div class="border-t border-brand-mint/20 pt-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-12"><h4 class="font-headline-md font-bold mb-4 uppercase text-white">feature 03: Fragen-Parkplatz</h4><p class="font-body-md text-brand-mint/80">Fragen und Schmerzereignisse werden direkt notiert. Beim nächsten Termin: eine klare Liste statt eines <br>Gedächtnislochs. Privat – kein automatisches Senden. Das war ein kritischer Usability-Test-Fund.</p></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
+<img alt="Fragen-Parkplatz Mockup 1" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwbBbnQ3K8FyAeHE7oQyIYha676UmT4xPeRozxClbCQMxyk147hua0R9hLxKpVe9ZAImvSpmUU-EH-DaQF9ngluCTiIkosVxUf8SzvBb9f0h-3zitCGDk9YAx4bd9oYSFzdkU5KCdK581u35tvH3MiaL9ku07PGSJ6L-eHWfQfTkdcqypaG7lkOUYHRlDiOEZEbXr2n3UTuNOgmyITjhQVfW-52_npGLHavwhDhH4kQwWJeT0XThBELhiArBnq2yhxJgMagNhOfwI4">
+<img alt="Fragen-Parkplatz Mockup 2" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu2B6VSdWp-VZF-lHbTdVui9WUB-302W_D3hAyfZSnhPt5SkTiO2A1KD8h4cWjx0CpL05u7vf0Uu3PU7rGKhfutsCNq_gw_YD8-E2rRQi7fPYsKx_2TnioBbzLLkmhtU-IokwjPSyVw25oFR7XClQ3XaZnKsDgWqClxiqXtYkEJlOdmyhLUqOkhNRki7PIA0Fy7xlVFs8GfTrMw15CayZ-D7T6PhSxIFqRbU5c0Gzcp9p5cmqr7jopQDUqwCj4W1TKhVcCpIpv3CS_">
+<img alt="Fragen-Parkplatz Mockup 3" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRFw585Tl29gnfZIB70I1epCQCmwWcRW0wkAlR_fJnlZ1ikAkjmFPKNzoM39gWwrkBVm0nN5J3jTG6NLjXtdBBPyQjxy2CGS3nIIkOdS80UZ2TKrvRRDCIQxHqIxAruG2dsXkuz7n3svzzdxJ1Sc53GO31j26jnGRrI3noRVFEcI92ZZlIvZjyWzhibc0N2Tsxhvy1GcNJtMz6X6NkHswxmFUWstIKX740UVKd7wP5xPIxI_aeglbkvhKHvaW-BIt9ar4SfBdUB9En">
+</div>
+</div>
+<!-- Feature 04 -->
+<div class="border-t border-brand-mint/20 pt-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-12"><h4 class="font-headline-md font-bold mb-4 uppercase text-white">feature 04: Automatisierter Praxis-Coach</h4><p class="font-body-md text-brand-mint/80">Automatisierte Nachrichten im Namen der eigenen Therapeutin. Nutzer lächelten im Test überrascht. <br>Das war der Moment, in dem klar wurde: Das ist der echte Unterschied zu jeder anderen Fitness-App.</p></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6"><img alt="Praxis-Coach Mockup" class="w-full aspect-[9/19.5] object-cover rounded-xl bg-surface-container/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc7TxRnSzYM6q6X_u_UVbk7VYyz0fsAOM6gYOX0u4e8EdtJGWNUv45iz1tMhozGeO4SfI7OLbTNkeXxlWzEkNlqugouxi_BS0m-EKGtU7XEpVll7wqaIG1BluoqU1__-BTU02s6bo-IANldG1ty7YEcHPpvF9BSD0yYssvvUr6_5BjTM6Fx_aF0YYih6JBi_yUddQgYbVaL58qhKxYwexfEu3bu428oZQY2Asme3eX9eaU7u1QmT244HySghDXM7XM5EHQ3KF34k9-"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Design-Prinzipien Section -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
+<div class="md:col-start-1 md:col-span-12">
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-secondary block mb-4">Design-Prinzipien</span>
+<h2 class="font-headline-lg text-headline-lg font-bold mb-12 leading-tight">Psychologie &amp; Verantwortung</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
+<div>
+<h4 class="font-headline-md font-bold text-primary mb-4">Psychologischer Kern</h4>
+<p class="font-body-lg text-secondary">Förderung der Selbstwirksamkeit. Der Nutzer soll seinen Körper verstehen lernen (Muscle Map), statt nur Anweisungen zu folgen.</p>
+</div>
+<div>
+<h4 class="font-headline-md font-bold text-primary mb-4">Ethische Verantwortung</h4>
+<p class="font-body-lg text-secondary">Vermeidung von Dark Patterns. Ein verpasstes Training wird nicht bestraft, sondern als „menschlich“ gerahmt. Verhinderung von Überforderung durch Schmerz-Validierung.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-gutter w-full aspect-[16/9] overflow-hidden"><img alt="Psychologie &amp; Verantwortung Visual" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi9UQgCWjE63upRnVpQCZ64IIeqgegt981nBvnvv0MgOBmIRyk18AS8SxzKz1kCBF9l2gdkMuX0iZ8GTbnkRkpRaU9t8M0mnCnx70fTAgAyIUCNWV0K4QMXtTqre-PvPh4sEBT4lVWSHZcxJHnoDtFF6eDhCwFwFCIXCX_UxXc7Ikru6BrzlWhzqLHvShAWs-1LoA7hQXurV2Z8M1VJI8T9xJkUgqJUVgO0_Jr9jg9v29MPeXmS9fi4_hWWnUktztTA5286zxpkuuPOQg"></div>
+</section><section class="mt-section-gap border-t border-primary pt-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end group cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_74}}'">
+<div>
+<span class="font-label-md text-label-md font-bold uppercase tracking-widest text-secondary block mb-gutter">Nächstes Projekt</span>
+<h2 class="font-display-lg text-display-lg font-extrabold uppercase tracking-tighter group-hover:italic transition-all">tomo</h2>
+</div>
+<div class="mt-gutter md:mt-0">
+<span class="material-symbols-outlined text-6xl group-hover:translate-x-4 transition-transform">arrow_forward</span>
+</div>
+</div>
+</section><section class="mt-section-gap px-margin-mobile md:px-margin-desktop mb-section-gap md:pr-0">
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-primary dark:border-outline bg-surface dark:bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-gutter max-w-container-max mx-auto">
+<div class="font-label-md text-label-md font-extrabold uppercase text-primary dark:text-on-background mb-4 md:mb-0">
+                DESIGNER.tanja.</div>
+<div class="font-label-sm text-label-sm font-medium uppercase tracking-wider text-primary dark:text-on-background mb-4 md:mb-0">
+                © 2026 ALL RIGHTS RESERVED
+            </div>
+<div class="flex gap-gutter items-center">
+<a class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary-fixed-dim hover:text-primary dark:hover:text-on-background transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+
+
+</div>
+</div>
+</footer>
+
+
+
+
+</body></html>
